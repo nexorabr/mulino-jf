@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Café Mulino · Centro, Juiz de Fora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@600;700;800&family=Cabin:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--verde:#123a2c;--verde2:#1d5a43;--tijolo:#b4532f;--ouro:#e3b05a;--creme:#f7eedf;--tinta:#1c1712;--m:22px}
+*{box-sizing:border-box;margin:0}img{display:block;max-width:100%;height:auto}html,body{overflow-x:clip}
+body{font:400 17px/1.55 Cabin,sans-serif;background:var(--creme);color:var(--tinta)}
+h1,h2,h3{font-family:'Abhaya Libre',serif;font-weight:800;line-height:1.02}
+section{padding:64px var(--m)}
+.pic img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;background:var(--ouro);color:var(--verde);font-weight:600;padding:15px 24px;text-decoration:none;border-radius:4px;min-height:48px}
+.btn.o{background:none;color:var(--creme);border:2px solid var(--creme)}
+.rot{font:600 13px Cabin;letter-spacing:.16em;text-transform:uppercase}
+/* topo */
+.topo{background:var(--verde);color:var(--creme);padding:0}
+.topo .pic{aspect-ratio:1/1.02}.topo .pic img{object-position:50% 35%}
+.topo .tx{padding:34px var(--m) 52px;border-top:8px solid var(--tijolo)}
+.topo .rot{color:var(--ouro);margin-bottom:14px}
+.topo h1{font-size:56px;margin-bottom:16px}.topo p{font-size:19px;margin-bottom:26px;max-width:34ch}
+.topo .bt{display:flex;flex-wrap:wrap;gap:12px}
+.friso{height:22px;background:repeating-linear-gradient(90deg,var(--tijolo) 0 46px,#9b4426 46px 48px)}
+/* faixa */
+.faixa{background:var(--ouro);color:var(--verde);padding:30px var(--m);display:flex;align-items:center;gap:18px}
+.faixa b{font:800 64px 'Abhaya Libre';line-height:.9}.faixa span{font-weight:600;line-height:1.3}
+/* vitrine */
+.vit h2{font-size:42px;color:var(--verde);margin:8px 0 12px}.vit .intro{margin-bottom:34px;max-width:36ch}.vit .rot{color:var(--tijolo)}
+.card{margin-bottom:34px;background:#fff;box-shadow:8px 8px 0 var(--tijolo)}
+.card .pic{aspect-ratio:4/4.4}
+.ct{padding:22px 22px 26px}.n{font:800 18px 'Abhaya Libre';color:var(--tijolo)}
+.ct h3{font-size:32px;color:var(--verde);margin:4px 0 8px}.ct p{margin-bottom:18px}
+.peca{display:inline-block;background:var(--verde);color:var(--creme);padding:13px 20px;border-radius:4px;text-decoration:none;font-weight:600;min-height:48px}
+/* casa */
+.casa{background:var(--tijolo);color:var(--creme);padding:0}
+.casa .cf .pic{aspect-ratio:4/4.6}.casa .pic img{object-position:50% 40%}
+.casa .tx{padding:48px var(--m) 56px}.casa .rot{color:var(--creme)}
+.casa h2{font-size:40px;margin:8px 0 14px}.casa .end{margin-top:22px;border-top:1px solid rgba(255,255,255,.4);padding-top:18px}
+.frase{background:var(--verde);color:var(--creme);padding:64px var(--m)}.frase p{font:700 36px/1.12 'Abhaya Libre'}
+/* galeria */
+.gal h2{font-size:40px;color:var(--verde);margin-bottom:22px}
+.gal .g{display:grid;gap:14px}.gal .g .pic{aspect-ratio:1/.9}.gal .g .pic.alta{aspect-ratio:1/1.1}
+/* depoimentos */
+.dep{background:var(--verde);color:var(--creme)}.dep h2{font-size:38px;margin-bottom:8px}.dep .rot{color:var(--ouro)}
+.dep blockquote{background:var(--creme);color:var(--tinta);padding:24px;margin-top:20px;border-left:8px solid var(--ouro);white-space:pre-line}
+.dep cite{display:block;margin-top:12px;font:600 14px Cabin;color:var(--verde2);font-style:normal}
+/* pedido */
+.ped{background:var(--creme)}.ped h2{font-size:40px;color:var(--verde);margin-bottom:10px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin:20px 0}.ped legend{font-weight:600;margin-bottom:10px;color:var(--tijolo)}
+.ped label{display:block;background:#fff;border:2px solid #d9c9aa;padding:12px 16px;border-radius:4px}
+.ped label:has(input[type=checkbox]:checked){background:var(--verde);border-color:var(--verde);color:var(--creme)}
+.ped label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+.ped input[type=text]{border:2px solid #d9c9aa;padding:10px 14px;border-radius:4px;margin:8px 0 18px;background:#fff;font-family:Cabin}
+.ped [data-msg]{background:#fff;border-left:6px solid var(--tijolo);padding:14px 16px;margin-bottom:18px;font-size:16px}
+.ped [data-envia]{display:block;text-align:center;background:var(--tijolo);color:#fff;padding:16px;border-radius:4px;text-decoration:none;font-weight:600}
+/* duvidas */
+.duv{background:var(--verde);color:var(--creme)}.duv h2{font-size:40px;margin-bottom:20px}
+details{border-top:1px solid rgba(255,255,255,.3)}details:last-child{border-bottom:1px solid rgba(255,255,255,.3)}
+summary{font-weight:600;padding:12px 0;font-size:18px}details p{padding:0 0 18px}
+/* horario */
+.hor h2{font-size:40px;color:var(--verde);margin-bottom:18px}.hor ul{list-style:none;padding:0;margin-bottom:26px}
+.hor li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:2px dotted #c9b894}
+.hor .end{margin-bottom:22px}
+footer{background:var(--tinta);color:var(--creme);padding:34px var(--m) 110px;font-size:15px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;background:var(--tijolo);color:#fff;text-align:center;padding:15px;border-radius:4px;text-decoration:none;font-weight:600;transform:translateY(170%);transition:transform .35s;z-index:9}.fixo.on{transform:none}
+@media(min-width:900px){
+ section{padding:96px max(40px,calc((100vw - 1100px)/2))}
+ .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh}.topo .pic{aspect-ratio:auto;order:2;height:100%}.topo .tx{border-top:0;border-right:8px solid var(--tijolo);align-self:center;padding:60px 56px}.topo h1{font-size:78px}
+ .vit .lista{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px}.card{margin:0}
+ .casa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.casa .cf,.casa .cf .pic{height:100%}.casa .cf .pic{aspect-ratio:auto}.casa .tx{align-self:center;padding:60px}
+ .gal .g{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .frase{padding:96px max(40px,calc((100vw - 1100px)/2))}.frase p{font-size:56px}
+ .dep .l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header class="topo"><div class="pic" data-abre="0"><img src="img/doce.jpg" alt="Café com doce de leite e chantilly na xícara do Café Mulino"></div>
+<div class="tx"><p class="rot" data-abre="1">Café Mulino · Centro · Juiz de Fora</p><h1 data-abre="2">Café, doce e brunch na Galeria Azarias Vilela</h1><p data-abre="3">Veja o que sai da cozinha e peça pelo WhatsApp.</p>
+<div class="bt" data-abre="4" data-cta-topo><a data-btn class="btn" href="https://wa.me/5532999170006?text=Oi%2C%20Caf%C3%A9%20Mulino%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn o" href="#vitrine">Ver a vitrine</a></div></div></header>
+<div class="friso"></div>
+<div class="faixa"><b>4,8</b><span>nota no Google, com 368 avaliações de quem já passou por aqui</span></div>
+<section class="vit" id="vitrine"><p class="rot">A vitrine</p><h2>O que você encontra no Mulino</h2><p class="intro">Seis pedidos para começar. Toque no que quiser e a mensagem já sai pronta.</p><div class="lista">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/doce.jpg" alt="Café com doce de leite" loading="lazy"></div><div class="ct"><span class="n">01</span><h3>Café com doce de leite</h3><p>Xícara da casa, chantilly e calda dourada por cima. Quem já foi diz que o café com doce de leite é de tirar o fôlego.</p><a data-btn class="peca" href="https://wa.me/5532999170006?text=Oi%2C%20Caf%C3%A9%20Mulino%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9%20com%20doce%20de%20leite.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/shake.jpg" alt="Milkshake de chocolate" loading="lazy"></div><div class="ct"><span class="n">02</span><h3>Milkshake de chocolate</h3><p>Taça alta com a marca Mulino, calda de chocolate escorrendo e chantilly no topo.</p><a data-btn class="peca" href="https://wa.me/5532999170006?text=Oi%2C%20Caf%C3%A9%20Mulino%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Milkshake%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/pao.jpg" alt="Pão de queijo" loading="lazy"></div><div class="ct"><span class="n">03</span><h3>Pão de queijo</h3><p>Servido no prato, douradinho, ao lado do milkshake.</p><a data-btn class="peca" href="https://wa.me/5532999170006?text=Oi%2C%20Caf%C3%A9%20Mulino%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20P%C3%A3o%20de%20queijo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/choco.jpg" alt="Café com chantilly e cobertura" loading="lazy"></div><div class="ct"><span class="n">04</span><h3>Café com chantilly e cobertura</h3><p>Chantilly maçaricado, fio de creme verde e um biscoitinho no pires.</p><a data-btn class="peca" href="https://wa.me/5532999170006?text=Oi%2C%20Caf%C3%A9%20Mulino%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caf%C3%A9%20com%20chantilly.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/brunch.jpg" alt="Brunch com ovo e abacate" loading="lazy"></div><div class="ct"><span class="n">05</span><h3>Brunch com ovo e abacate</h3><p>Torrada com abacate e tomate, ovo frito e café coado ao lado.</p><a data-btn class="peca" href="https://wa.me/5532999170006?text=Oi%2C%20Caf%C3%A9%20Mulino%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Brunch%20com%20ovo%20e%20abacate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Bolos, tortas e doces" loading="lazy"></div><div class="ct"><span class="n">06</span><h3>Bolos, tortas e doces</h3><p>A vitrine da casa: bolos, tortas e copinhos, tudo à vista.</p><a data-btn class="peca" href="https://wa.me/5532999170006?text=Oi%2C%20Caf%C3%A9%20Mulino%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolos%2C%20tortas%20e%20doces.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></section>
+<section class="casa"><div class="cf" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada de tijolo do Café Mulino" loading="lazy"></div></div>
+<div class="tx"><p class="rot">A casa</p><h2>Fachada de tijolo, mesas na porta</h2><p>Lojas 101 e 102 da Galeria Azarias Vilela, no Centro de Juiz de Fora. Tem mesa com cadeira colorida e o salão logo atrás da porta.</p><div class="end"><b>Endereço</b><br>Galeria Azarias Vilela, 30 · lojas 101 e 102<br>Centro, Juiz de Fora - MG, 36010-200</div></div></section>
+<section class="frase"><p data-palavras>Café com doce de leite, brunch, bolo e almoço: tem opção para o dia inteiro de Centro.</p></section>
+<section class="gal"><p class="rot" style="color:var(--tijolo)">Galeria</p><h2>Mais um pouco da casa</h2><div class="g">
+<div data-entra="foto"><div class="pic alta"><img src="img/coado.jpg" alt="Café coado no filtro ao lado de torradas" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/bolos.jpg" alt="Bolos e tortas na vitrine" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/copos.jpg" alt="Copinhos de sobremesa na vitrine" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic alta"><img src="img/mesas.jpg" alt="Mesas e cadeiras na porta do café" loading="lazy"></div></div></div></section>
+<section class="dep"><p class="rot">No Google</p><h2>Quem deu 5 estrelas</h2><div class="l">
+<blockquote>Ótimo ambiente, excelente atendimento e várias opções de almoço com destaque para o prato do JF Sabor 2026 - que é sensacional! Recomendo<cite>Anabela M. · no Google</cite></blockquote>
+<blockquote>Que experiência maravilhosa!
+Pedi uma tilápia ao molho de alcaparras, arroz integral e legumes (moranga e brócolis). Comida deliciosa! Recomendo e voltarei sempre! De comer se deliciando em cada mordida. Recomendo a todos! Venham sem medo e com expectativa 🩷✨<cite>Ana C. · no Google</cite></blockquote>
+<blockquote>Comida top, bem temperada, muita opção legal pra almoço e lanches/sobremesas.<cite>Romero S. · no Google</cite></blockquote></div></section>
+<section class="ped"><p class="rot" style="color:var(--tijolo)">Monte o pedido</p><h2>O que vai hoje?</h2><p>Marque o que quer e a mensagem se escreve sozinha.</p>
+<form data-pedido="5532999170006" data-oi="Oi, Café Mulino! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e como retiro?"><fieldset><legend>Escolha um ou mais</legend><label><input type="checkbox" value="Café com doce de leite" checked>Café com doce de leite</label><label><input type="checkbox" value="Milkshake de chocolate">Milkshake de chocolate</label><label><input type="checkbox" value="Pão de queijo">Pão de queijo</label><label><input type="checkbox" value="Café com chantilly">Café com chantilly</label><label><input type="checkbox" value="Brunch com ovo e abacate">Brunch com ovo e abacate</label><label><input type="checkbox" value="Bolos, tortas e doces">Bolos, tortas e doces</label></fieldset>
+<label for="det" style="background:none;border:0;padding:0;font-weight:600">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Café Mulino! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia href="https://wa.me/5532999170006" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="duv"><h2>Dúvidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens no "Monte o pedido" ou toque em "Pedir no WhatsApp" no item. A conversa abre com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abre?</summary><p>De segunda a sexta, das 9h30 às 19h. Sábado, das 10h às 14h. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>Galeria Azarias Vilela, 30, lojas 101 e 102, no Centro de Juiz de Fora.</p></details></section>
+<section class="hor"><p class="rot" style="color:var(--tijolo)">Horário e endereço</p><h2>Venha tomar um café</h2><ul>
+<li><span>Segunda a sexta</span><b>9h30 – 19h</b></li><li><span>Sábado</span><b>10h – 14h</b></li><li><span>Domingo</span><b>Fechado</b></li></ul>
+<p class="end">Galeria Azarias Vilela, 30 · lojas 101 e 102<br>Centro, Juiz de Fora - MG</p><a data-btn class="btn" style="background:var(--verde);color:var(--creme)" href="https://wa.me/5532999170006?text=Oi%2C%20Caf%C3%A9%20Mulino%21%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20pergunta." target="_blank" rel="noopener">Falar no WhatsApp</a></section>
+<footer>Café Mulino · Unidade Centro · Juiz de Fora - MG</footer>
+<a class="fixo" href="https://wa.me/5532999170006?text=Oi%2C%20Caf%C3%A9%20Mulino%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script src="kit.js" defer></script><script>addEventListener('scroll',()=>document.querySelector('.fixo').classList.toggle('on',scrollY>700),{passive:true})</script></body></html>
